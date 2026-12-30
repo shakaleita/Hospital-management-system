@@ -1,5 +1,7 @@
 # Hospital Management System
 
+[العربية](README.ar.md) · English edition
+
 <!-- DS9-discovery -->
 **Hospital management system in C# and .NET 10 — source code, local demo and automated tests.**
 
