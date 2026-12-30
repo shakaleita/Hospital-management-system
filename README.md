@@ -1,5 +1,11 @@
 # Hospital Management System
 
+<!-- DS9-discovery -->
+**Hospital management system in C# and .NET 10 — source code, local demo and automated tests.**
+
+Ward bed management, bed availability and duplicate admission-allocation prevention with synthetic records. Includes a browser workspace, terminal mode and guided engineering tour. A focused learning and portfolio project, not a production management system.
+<!-- /DS9-discovery -->
+
 <!-- DS9-tour-intro -->
 **One bed. One active stay. No accidental double allocation.**
 
