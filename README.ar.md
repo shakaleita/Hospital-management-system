@@ -2,6 +2,10 @@
 
 # إدارة المستشفيات
 
+
+![مخطط آلية عمل Hospital Management](docs/portfolio-cover.svg)
+
+
 **الحلول الرقمية 9 | مختبر هندسة البرمجيات**
 
 [النسخة الإنجليزية](README.md) · [الشفرة المصدرية](https://github.com/shakaleita/Hospital-management-system) · [تحميل المشروع](https://github.com/shakaleita/Hospital-management-system/archive/refs/heads/main.zip) · [نتائج الاختبارات](https://github.com/shakaleita/Hospital-management-system/actions)
